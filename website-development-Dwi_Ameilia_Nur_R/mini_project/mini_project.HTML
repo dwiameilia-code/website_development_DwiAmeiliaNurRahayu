@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amelia Bakery</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to bottom, #fff0f5, #f5f7ff);
+      color:#333;
+    }
+
+    header{
+      background: linear-gradient(135deg,#ff9ecf,#a18cd1);
+      color:white;
+      text-align:center;
+      padding:70px 20px;
+      border-bottom-left-radius:40px;
+      border-bottom-right-radius:40px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    header h1{
+      font-size:50px;
+    }
+
+    header p{
+      margin-top:15px;
+      font-size:18px;
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      padding:18px;
+      background:white;
+      position:sticky;
+      top:0;
+      z-index:100;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#a18cd1;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff69b4;
+      transform:scale(1.1);
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    .judul{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:35px;
+      color:#a18cd1;
+    }
+
+    .owner{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:center;
+      gap:40px;
+    }
+
+    .owner img{
+      width:280px;
+      border-radius:25px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+      transition:0.4s;
+    }
+
+    .owner img:hover{
+      transform:scale(1.05) rotate(-2deg);
+    }
+
+    .owner-text{
+      max-width:500px;
+    }
+
+    .owner-text h2{
+      color:#ff69b4;
+      margin-bottom:15px;
+      font-size:32px;
+    }
+
+    .owner-text p{
+      line-height:1.8;
+      font-size:17px;
+    }
+
+    .produk-container{
+      display:flex;
+      flex-wrap:wrap;
+      gap:25px;
+      justify-content:center;
+    }
+
+    article{
+      width:280px;
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.4s;
+    }
+
+    article:hover{
+      transform:translateY(-10px);
+    }
+
+    article img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    article h3{
+      padding:15px;
+      color:#a18cd1;
+    }
+
+    article p{
+      padding:0 15px 20px;
+    }
+
+    .funfact{
+      background:white;
+      border-radius:25px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .funfact h2{
+      color:#ff69b4;
+      margin-bottom:20px;
+    }
+
+    .funfact p{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    .kontak{
+      background:linear-gradient(135deg,#a18cd1,#ff9ecf);
+      color:white;
+      text-align:center;
+      border-radius:30px;
+      padding:50px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍰 Ameiilia`s Sweet Bakery</h1>
+    <p>Manisnya bikin lupa mantan ✨</p>
+  </header>
+
+  <nav>
+    <a href="">Home</a>
+    <a href="">Owner</a>
+    <a href="">Produk</a>
+    <a href="">Fun Fact</a>
+    <a href="">Kontak</a>
+  </nav>
+
+  <!-- OWNER -->
+  <section>
+
+    <h1 class="judul">👑 Owner Cantik</h1>
+
+    <div class="owner">
+
+      <img src="./mei.jpeg" alt="Owner">
+
+      <div class="owner-text">
+        <h2>Haii, Aku Ameilia 💕</h2>
+
+        <p>
+          Ameilia Sweet Bakery adalah UMKM kecil yang dibuat dengan penuh cinta dan gula 🍓✨
+          Semua roti dan dessert dibuat fresh setiap hari supaya customer happy terus~
+        </p>
+
+        <br>
+
+        <p>
+          Motto toko ini:
+          <b>"Kalau hidup pahit, makan dessert aja dulu:>."</b> 🍰
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUK -->
+  <section>
+
+    <h1 class="judul">🧁 Produk Favorit</h1>
+
+    <div class="produk-container">
+
+      <article>
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800">
+        <h3>Roti Coklat</h3>
+        <p>Isi coklat lumer yang bikin mood langsung bagus 🍫</p>
+      </article>
+
+      <article>
+        <img src="https://images.unsplash.com/photo-1527904324834-3bda86da6771?q=80&w=1200">>
+        <h3>Donat Gemoy</h3>
+        <p>Empuk, manis, lucu kaya ownernya 😌</p>
+      </article>
+
+      <article>
+        <img src="milk.jpeg">
+        <h3>Milk Strawberry</h3>
+        <p>Minuman pink favorit cewe-cewe lucuu 🍓</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- FUN FACT -->
+  <section>
+
+    <div class="funfact">
+
+      <h2>✨ Fun Fact Bakery ✨</h2>
+
+      <p>🍞 Roti paling laris sold out dalam 15 menit</p>
+      <p>🧁 Customer bilang: "sekali coba jadi langganan"</p>
+      <p>🐻 Owner suka kasih bonus kalau pembelinya ramah</p>
+      <p>💗 Motto hidup owner: skincare boleh mahal, diet nanti aja</p>
+
+    </div>
+
+  </section>
+
+  <!-- KONTAK -->
+  <section>
+
+    <div class="kontak">
+
+      <h1>📞 Kontak Kami 082269451407</h1>
+
+      <br>
+
+      <p>📍 Bandar Lampung</p>
+      <p>📸 Instagram : @ameiiliasweetbakery</p>
+      <p>📱 WhatsApp : 0812-3456-7890</p>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Ameiiilia`s Sweet Bakery | Dibuat dengan cinta 💕</p>
+  </footer>
+
+</body>
+</html>

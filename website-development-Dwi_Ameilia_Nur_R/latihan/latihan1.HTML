@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Biodata — Latihan 1</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --cream: #f5f0e8;
+      --ink: #1a1208;
+      --gold: #c9a84c;
+      --rust: #b84c2e;
+      --sage: #4a6741;
+      --light: #faf8f4;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--cream);
+      font-family: 'DM Sans', sans-serif;
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(201,168,76,0.12) 0%, transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(184,76,46,0.08) 0%, transparent 40%);
+      pointer-events: none;
+    }
+
+    .card {
+      background: var(--light);
+      max-width: 640px;
+      width: 100%;
+      border-radius: 2px;
+      box-shadow:
+        0 2px 4px rgba(26,18,8,0.06),
+        0 12px 40px rgba(26,18,8,0.12),
+        8px 8px 0 var(--gold);
+      overflow: hidden;
+      animation: rise 0.7s cubic-bezier(0.16,1,0.3,1) both;
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(30px) scale(0.97); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .header {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 2.5rem 2.5rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::after {
+      content: 'BIODATA';
+      position: absolute;
+      right: -10px; bottom: -20px;
+      font-family: 'Playfair Display', serif;
+      font-size: 5rem;
+      font-weight: 700;
+      color: rgba(201,168,76,0.08);
+      letter-spacing: 0.1em;
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--ink);
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.75rem;
+      border-radius: 1px;
+      margin-bottom: 1rem;
+    }
+
+    .avatar-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 1.5rem;
+    }
+
+    .avatar {
+      width: 80px; height: 80px;
+      border-radius: 2px;
+      background: linear-gradient(135deg, var(--gold), var(--rust));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--light);
+      flex-shrink: 0;
+      box-shadow: 3px 3px 0 rgba(201,168,76,0.3);
+    }
+
+    .header-name h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      line-height: 1.1;
+      margin-bottom: 0.3rem;
+    }
+
+    .header-name p {
+      font-size: 0.85rem;
+      color: rgba(245,240,232,0.6);
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+
+    .divider {
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--rust), transparent);
+    }
+
+    .body {
+      padding: 2rem 2.5rem;
+    }
+
+    .section-title {
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(201,168,76,0.4), transparent);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .info-item {
+      animation: fadeSlide 0.5s ease both;
+    }
+
+    .info-item:nth-child(1) { animation-delay: 0.1s; }
+    .info-item:nth-child(2) { animation-delay: 0.15s; }
+    .info-item:nth-child(3) { animation-delay: 0.2s; }
+    .info-item:nth-child(4) { animation-delay: 0.25s; }
+    .info-item:nth-child(5) { animation-delay: 0.3s; grid-column: 1/-1; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateX(-8px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    .info-label {
+      font-size: 0.7rem;
+      color: var(--sage);
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+
+    .info-value {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--ink);
+      border-bottom: 1.5px solid rgba(26,18,8,0.1);
+      padding-bottom: 0.4rem;
+    }
+
+    .hobbies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .hobby-tag {
+      background: transparent;
+      border: 1.5px solid var(--ink);
+      color: var(--ink);
+      font-size: 0.78rem;
+      padding: 0.3rem 0.9rem;
+      border-radius: 100px;
+      letter-spacing: 0.03em;
+      transition: all 0.2s;
+      cursor: default;
+    }
+
+    .hobby-tag:hover {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .quote-block {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 1.25rem 1.5rem;
+      border-radius: 2px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .quote-block::before {
+      content: '\201C';
+      font-family: 'Playfair Display', serif;
+      font-size: 5rem;
+      color: var(--gold);
+      position: absolute;
+      top: -10px; left: 10px;
+      line-height: 1;
+      opacity: 0.5;
+    }
+
+    .quote-text {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      padding-left: 1.5rem;
+    }
+
+    .footer {
+      padding: 1rem 2.5rem;
+      background: rgba(201,168,76,0.08);
+      border-top: 1px solid rgba(201,168,76,0.2);
+      font-size: 0.72rem;
+      color: rgba(26,18,8,0.4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <div class="badge">Latihan 1 · Praktikum Web</div>
+    <div class="avatar-row">
+      <div class="avatar">
+    <img src="foto.jpeg" alt="Foto Profil">
+</div>
+      <div class="header-name">
+        <h1>Dwi Ameilia Nur RAhayu</h1>
+        <p>Mahasiswa Teknlogi Informasi</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="body">
+
+    <div class="section-title">Informasi Pribadi</div>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="info-label">NIM</div>
+        <div class="info-value">2025806073</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Jurusan</div>
+        <div class="info-value">Teknologi Informasi</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Tempat Lahir</div>
+        <div class="info-value">KOTABUMI,Lampung Utara</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Tanggal Lahir</div>
+        <div class="info-value">15 Mei 2006</div>
+      </div>
+      <div class="info-item">
+        <div class="info-label">Alamat</div>
+        <div class="info-value">Perumahan Taman Buah 2 ,Kutabumi</div>
+      </div>
+    </div>
+
+    <div class="section-title">Hobi & Minat</div>
+    <div class="hobbies">
+      <span class="hobby-tag">lari</span>
+      <span class="hobby-tag">Fotografi</span>
+      <span class="hobby-tag">Coding</span>
+      <span class="hobby-tag">Hiking</span>
+      <span class="hobby-tag">Desain Grafis</span>
+      <span class="hobby-tag">Musik</span>
+    </div>
+
+    <div class="section-title">Motto</div>
+    <div class="quote-block">
+      <p class="quote-text">Belajar tanpa berpikir adalah sia-sia, berpikir tanpa belajar adalah berbahaya.</p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <span><span class="dot"></span> &nbsp;Biodata Diri</span>
+    <span>2025 / 2026</span>
+  </div>
+</div>
+
+</body>
+</html>

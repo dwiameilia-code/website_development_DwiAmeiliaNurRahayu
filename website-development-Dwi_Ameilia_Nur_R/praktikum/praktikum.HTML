@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mei Food</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#fff5f7;
+}
+
+header{
+    background:linear-gradient(135deg,#ff6b81,#ff8fab);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#ff4d6d;
+    font-weight:bold;
+    margin:0 15px;
+}
+
+nav a:hover{
+    color:#d6336c;
+}
+
+section{
+    padding:40px 10%;
+}
+
+.judul{
+    text-align:center;
+    color:#d6336c;
+    margin-bottom:20px;
+}
+
+article{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.produk{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:15px;
+    text-align:center;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff4d6d;
+    color:white;
+    padding:8px 15px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+footer{
+    background:#ff6b81;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🍓 Mei Food</h1>
+    <p>Makanan & Minuman Favorit dengan Harga Terjangkau</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#produk">Produk</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="tentang">
+    <article>
+        <h2 class="judul">Tentang Kami</h2>
+        <p>
+            Mei Food adalah UMKM yang menyediakan berbagai makanan
+            dan minuman kekinian dengan kualitas terbaik dan harga ramah kantong.
+        </p>
+    </article>
+</section>
+
+<section id="produk">
+    <h2 class="judul">Produk Unggulan</h2>
+
+    <div class="produk">
+
+        <article class="card">
+            <img src="nasi_goreng.png" alt="Nasi Goreng">
+            <div class="card-body">
+                <h3>Nasi Goreng Spesial</h3>
+                <p>Rp15.000</p>
+                <a href="#" class="btn">Pesan</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="milk_strawbery.png" alt="Milk Strawberry">
+            <div class="card-body">
+                <h3>Milk Strawberry</h3>
+                <p>Rp12.000</p>
+                <a href="#" class="btn">Pesan</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="donat.png" alt="Donat">
+            <div class="card-body">
+                <h3>Donat Coklat</h3>
+                <p>Rp10.000</p>
+                <a href="#" class="btn">Pesan</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section id="kontak">
+    <article>
+        <h2 class="judul">Kontak</h2>
+        <p>📍 Jakarta</p>
+        <p>📞 0812-3456-7890</p>
+        <p>📧 meifood@gmail.com</p>
+    </article>
+</section>
+
+<footer>
+    <p>&copy; 2026 Mei Food | Website Profil UMKM</p>
+</footer>
+
+</body>
+</html>
